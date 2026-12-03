@@ -14,14 +14,14 @@ x install Pacsea
 
 ## Code insight
 
-Total: **255,056** lines of code across **703** files in the top 5 languages.
+Total: **264,731** lines of code across **714** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 180,748 | 4,928 | 15,088 | 514 |
+| Rust | 190,191 | 4,904 | 15,702 | 525 |
 | Svg | 42,180 | 88 | 48 | 163 |
 | Json | 17,098 | 0 | 0 | 10 |
-| Yaml | 6,901 | 36 | 39 | 4 |
+| Yaml | 7,132 | 36 | 39 | 4 |
 | Sh | 3,594 | 497 | 481 | 12 |
 
 ## Source
@@ -33,7 +33,7 @@ Total: **255,056** lines of code across **703** files in the top 5 languages.
 ## Release
 
 - **Latest**: `walkthroughs-1` (2026-11-27)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 1
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **255,056** lines of code across **703** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 97 · **Open PRs**: 0 · **Closed issues**: 39 · **Open issues**: 14 · **Commits**: 1507
+- **Releases**: 25 · **Merged PRs**: 99 · **Open PRs**: 0 · **Closed issues**: 39 · **Open issues**: 14 · **Commits**: 1583
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 5 | 0 | 1 | 0 | 74 |
-| last60d | 2026-10-02 | 1 | 7 | 0 | 1 | 0 | 82 |
-| 90d | 2026-09-02 | 1 | 7 | 0 | 1 | 0 | 84 |
-| last180d | 2026-06-04 | 1 | 10 | 0 | 2 | 0 | 113 |
-| 360d | 2025-12-06 | 9 | 44 | 0 | 24 | 14 | 496 |
-| last720d | 2024-12-11 | 25 | 97 | 0 | 39 | 14 | 1507 |
+| 30d | 2026-11-03 | 1 | 7 | 0 | 1 | 0 | 148 |
+| last60d | 2026-10-04 | 1 | 9 | 0 | 1 | 0 | 156 |
+| 90d | 2026-09-04 | 1 | 9 | 0 | 1 | 0 | 158 |
+| last180d | 2026-06-06 | 1 | 12 | 0 | 2 | 0 | 187 |
+| 360d | 2025-12-08 | 9 | 45 | 0 | 24 | 14 | 570 |
+| last720d | 2024-12-13 | 25 | 99 | 0 | 39 | 14 | 1583 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for Pacsea lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:22:32Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:38:54Z._
