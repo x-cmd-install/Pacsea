@@ -14,11 +14,11 @@ x install Pacsea
 
 ## Code insight
 
-Total: **254,905** lines of code across **687** files in the top 5 languages.
+Total: **255,013** lines of code across **687** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 179,852 | 4,154 | 14,458 | 497 |
+| Rust | 179,960 | 4,160 | 14,470 | 497 |
 | Svg | 42,180 | 88 | 48 | 163 |
 | Json | 17,098 | 0 | 0 | 10 |
 | Yaml | 7,132 | 36 | 39 | 4 |
@@ -33,27 +33,27 @@ Total: **254,905** lines of code across **687** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.3` (2026-11-27)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 309 · **Forks**: 13 · **Open issues**: 53 · **Contributors**: 9
+- **Stars**: 310 · **Forks**: 13 · **Open issues**: 54 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 100 · **Open PRs**: 0 · **Closed issues**: 39 · **Open issues**: 14 · **Commits**: 1614
+- **Releases**: 26 · **Merged PRs**: 101 · **Open PRs**: 2 · **Closed issues**: 40 · **Open issues**: 14 · **Commits**: 1617
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 8 | 0 | 1 | 0 | 178 |
-| last60d | 2026-10-09 | 2 | 10 | 0 | 1 | 0 | 186 |
-| 90d | 2026-09-09 | 2 | 10 | 0 | 1 | 0 | 188 |
-| last180d | 2026-06-11 | 2 | 13 | 0 | 2 | 0 | 217 |
-| 360d | 2025-12-13 | 10 | 45 | 0 | 22 | 9 | 545 |
-| last720d | 2024-12-18 | 26 | 100 | 0 | 39 | 14 | 1614 |
+| 30d | 2026-11-09 | 2 | 9 | 2 | 2 | 0 | 180 |
+| last60d | 2026-10-10 | 2 | 11 | 2 | 2 | 0 | 188 |
+| 90d | 2026-09-10 | 2 | 11 | 2 | 2 | 0 | 190 |
+| last180d | 2026-06-12 | 2 | 14 | 2 | 3 | 0 | 219 |
+| 360d | 2025-12-14 | 10 | 46 | 2 | 23 | 9 | 547 |
+| last720d | 2024-12-19 | 26 | 101 | 2 | 40 | 14 | 1617 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for Pacsea lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:30:24Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:31:08Z._
