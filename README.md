@@ -48,12 +48,12 @@ Total: **255,013** lines of code across **687** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 9 | 2 | 2 | 0 | 180 |
-| last60d | 2026-10-11 | 2 | 11 | 2 | 2 | 0 | 188 |
-| 90d | 2026-09-11 | 2 | 11 | 2 | 2 | 0 | 190 |
-| last180d | 2026-06-13 | 2 | 14 | 2 | 3 | 0 | 219 |
-| 360d | 2025-12-15 | 10 | 43 | 2 | 21 | 7 | 547 |
-| last720d | 2024-12-20 | 26 | 101 | 2 | 40 | 14 | 1617 |
+| 30d | 2026-11-11 | 2 | 9 | 2 | 2 | 0 | 180 |
+| last60d | 2026-10-12 | 2 | 11 | 2 | 2 | 0 | 188 |
+| 90d | 2026-09-12 | 2 | 11 | 2 | 2 | 0 | 190 |
+| last180d | 2026-06-14 | 2 | 14 | 2 | 3 | 0 | 219 |
+| 360d | 2025-12-16 | 10 | 42 | 2 | 21 | 7 | 547 |
+| last720d | 2024-12-21 | 26 | 101 | 2 | 40 | 14 | 1617 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for Pacsea lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:51:01Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:13:27Z._
