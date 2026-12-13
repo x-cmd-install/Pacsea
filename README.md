@@ -14,7 +14,7 @@ x install Pacsea
 
 ## Code insight
 
-Total: **255,013** lines of code across **687** files in the top 5 languages.
+Total: **255,070** lines of code across **687** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,7 +33,7 @@ Total: **255,013** lines of code across **687** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.3` (2026-11-27)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-13
 - **Assets in release**: 1
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **255,013** lines of code across **687** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 101 · **Open PRs**: 2 · **Closed issues**: 40 · **Open issues**: 14 · **Commits**: 1617
+- **Releases**: 26 · **Merged PRs**: 102 · **Open PRs**: 2 · **Closed issues**: 40 · **Open issues**: 14 · **Commits**: 1619
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 9 | 2 | 2 | 0 | 180 |
-| last60d | 2026-10-13 | 2 | 11 | 2 | 2 | 0 | 188 |
-| 90d | 2026-09-13 | 2 | 11 | 2 | 2 | 0 | 190 |
-| last180d | 2026-06-15 | 2 | 14 | 2 | 3 | 0 | 219 |
-| 360d | 2025-12-17 | 10 | 42 | 2 | 21 | 7 | 547 |
-| last720d | 2024-12-22 | 26 | 101 | 2 | 40 | 14 | 1617 |
+| 30d | 2026-11-13 | 2 | 10 | 2 | 2 | 0 | 156 |
+| last60d | 2026-10-14 | 2 | 12 | 2 | 2 | 0 | 181 |
+| 90d | 2026-09-14 | 2 | 12 | 2 | 2 | 0 | 191 |
+| last180d | 2026-06-16 | 2 | 15 | 2 | 3 | 0 | 220 |
+| 360d | 2025-12-18 | 10 | 43 | 2 | 21 | 7 | 500 |
+| last720d | 2024-12-23 | 26 | 102 | 2 | 40 | 14 | 1619 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for Pacsea lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:35:21Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:14:55Z._
