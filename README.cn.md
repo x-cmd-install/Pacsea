@@ -14,7 +14,7 @@ x install Pacsea
 
 ## 代码洞察
 
-合计: **255,045** 行代码（覆盖前 5 种语言、共 **687** 个文件）。
+合计: **255,661** 行代码（覆盖前 5 种语言、共 **687** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
@@ -27,14 +27,14 @@ x install Pacsea
 ## 源代码
 
 - **上游仓库**: <https://github.com/Firstp1ck/Pacsea>
-- **官网**: <https://firstp1ck.github.io/Pacsea/>
+- **官网**: <https://pac.firstpick.dev/>
 - **许可证**: MIT
 
 ## 发布
 
-- **最新版本**: `v0.8.3` (2026-11-27)
-- **最近提交**: 2026-12-23
-- **Release 含资产**: 1 个
+- **最新版本**: `v0.8.3` (2026-12-05)
+- **最近提交**: 2026-12-24
+- **Release 含资产**: 3 个
 
 ## 流行度
 
@@ -42,24 +42,26 @@ x install Pacsea
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 102 · **开放 PR**: 2 · **已关闭 issue**: 40 · **开放 issue**: 14 · **提交数**: 1622
+- **发布数**: 26 · **已合并 PR**: 102 · **开放 PR**: 4 · **已关闭 issue**: 40 · **开放 issue**: 14 · **提交数**: 1625
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 6 | 2 | 1 | 0 | 159 |
-| last60d | 2026-10-25 | 2 | 10 | 2 | 2 | 0 | 184 |
-| 90d | 2026-09-25 | 2 | 12 | 2 | 2 | 0 | 192 |
-| last180d | 2026-06-27 | 2 | 15 | 2 | 3 | 0 | 223 |
-| 360d | 2025-12-29 | 8 | 40 | 2 | 18 | 7 | 497 |
-| last720d | 2025-01-03 | 26 | 102 | 2 | 40 | 14 | 1622 |
+| 30d | 2026-11-25 | 2 | 6 | 4 | 1 | 0 | 162 |
+| last60d | 2026-10-26 | 2 | 10 | 4 | 2 | 0 | 187 |
+| 90d | 2026-09-26 | 2 | 12 | 4 | 2 | 0 | 195 |
+| last180d | 2026-06-28 | 2 | 15 | 4 | 3 | 0 | 226 |
+| 360d | 2025-12-30 | 8 | 40 | 4 | 18 | 7 | 500 |
+| last720d | 2025-01-04 | 26 | 102 | 4 | 40 | 14 | 1625 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [pacsea-walkthroughs-1.zip](https://github.com/Firstp1ck/Pacsea/releases/download/walkthroughs-1/pacsea-walkthroughs-1.zip) | 85.4 MiB | `other` |
+| [pacsea-aarch64](https://github.com/Firstp1ck/Pacsea/releases/download/v0.8.3/pacsea-aarch64) | 28.7 MiB | `other` |
+| [pacsea-x86_64](https://github.com/Firstp1ck/Pacsea/releases/download/v0.8.3/pacsea-x86_64) | 30.4 MiB | `other` |
+| [SHA256SUMS](https://github.com/Firstp1ck/Pacsea/releases/download/v0.8.3/SHA256SUMS) | 161 B | `other` |
 
 ## 改进这些数据
 
@@ -70,4 +72,4 @@ Pacsea 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:53:37Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:27:24Z._

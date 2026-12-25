@@ -14,7 +14,7 @@ x install Pacsea
 
 ## Code insight
 
-Total: **255,045** lines of code across **687** files in the top 5 languages.
+Total: **255,661** lines of code across **687** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -27,14 +27,14 @@ Total: **255,045** lines of code across **687** files in the top 5 languages.
 ## Source
 
 - **Upstream**: <https://github.com/Firstp1ck/Pacsea>
-- **Homepage**: <https://firstp1ck.github.io/Pacsea/>
+- **Homepage**: <https://pac.firstpick.dev/>
 - **License**: MIT
 
 ## Release
 
-- **Latest**: `v0.8.3` (2026-11-27)
-- **Last commit**: 2026-12-23
-- **Assets in release**: 1
+- **Latest**: `v0.8.3` (2026-12-05)
+- **Last commit**: 2026-12-24
+- **Assets in release**: 3
 
 ## Popularity
 
@@ -42,24 +42,26 @@ Total: **255,045** lines of code across **687** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 102 · **Open PRs**: 2 · **Closed issues**: 40 · **Open issues**: 14 · **Commits**: 1622
+- **Releases**: 26 · **Merged PRs**: 102 · **Open PRs**: 4 · **Closed issues**: 40 · **Open issues**: 14 · **Commits**: 1625
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 6 | 2 | 1 | 0 | 159 |
-| last60d | 2026-10-25 | 2 | 10 | 2 | 2 | 0 | 184 |
-| 90d | 2026-09-25 | 2 | 12 | 2 | 2 | 0 | 192 |
-| last180d | 2026-06-27 | 2 | 15 | 2 | 3 | 0 | 223 |
-| 360d | 2025-12-29 | 8 | 40 | 2 | 18 | 7 | 497 |
-| last720d | 2025-01-03 | 26 | 102 | 2 | 40 | 14 | 1622 |
+| 30d | 2026-11-25 | 2 | 6 | 4 | 1 | 0 | 162 |
+| last60d | 2026-10-26 | 2 | 10 | 4 | 2 | 0 | 187 |
+| 90d | 2026-09-26 | 2 | 12 | 4 | 2 | 0 | 195 |
+| last180d | 2026-06-28 | 2 | 15 | 4 | 3 | 0 | 226 |
+| 360d | 2025-12-30 | 8 | 40 | 4 | 18 | 7 | 500 |
+| last720d | 2025-01-04 | 26 | 102 | 4 | 40 | 14 | 1625 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [pacsea-walkthroughs-1.zip](https://github.com/Firstp1ck/Pacsea/releases/download/walkthroughs-1/pacsea-walkthroughs-1.zip) | 85.4 MiB | `other` |
+| [pacsea-aarch64](https://github.com/Firstp1ck/Pacsea/releases/download/v0.8.3/pacsea-aarch64) | 28.7 MiB | `other` |
+| [pacsea-x86_64](https://github.com/Firstp1ck/Pacsea/releases/download/v0.8.3/pacsea-x86_64) | 30.4 MiB | `other` |
+| [SHA256SUMS](https://github.com/Firstp1ck/Pacsea/releases/download/v0.8.3/SHA256SUMS) | 161 B | `other` |
 
 ## Improve this data
 
@@ -70,4 +72,4 @@ Install metadata for Pacsea lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:53:36Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:27:23Z._
