@@ -14,11 +14,11 @@ x install Pacsea
 
 ## Code insight
 
-Total: **255,652** lines of code across **687** files in the top 5 languages.
+Total: **251,281** lines of code across **676** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 179,926 | 4,157 | 14,467 | 497 |
+| Rust | 175,555 | 3,960 | 13,901 | 486 |
 | Svg | 42,180 | 88 | 48 | 163 |
 | Json | 17,098 | 0 | 0 | 10 |
 | Yaml | 7,132 | 36 | 39 | 4 |
@@ -33,27 +33,27 @@ Total: **255,652** lines of code across **687** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.3` (2026-12-05)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-28
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 309 · **Forks**: 13 · **Open issues**: 54 · **Contributors**: 9
+- **Stars**: 308 · **Forks**: 14 · **Open issues**: 54 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 102 · **Open PRs**: 5 · **Closed issues**: 40 · **Open issues**: 14 · **Commits**: 1626
+- **Releases**: 26 · **Merged PRs**: 105 · **Open PRs**: 2 · **Closed issues**: 40 · **Open issues**: 14 · **Commits**: 1638
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 6 | 5 | 1 | 0 | 40 |
-| last60d | 2026-10-29 | 2 | 10 | 5 | 2 | 0 | 188 |
-| 90d | 2026-09-29 | 2 | 12 | 5 | 2 | 0 | 196 |
-| last180d | 2026-07-01 | 2 | 15 | 5 | 3 | 0 | 218 |
-| 360d | 2026-01-02 | 8 | 40 | 5 | 18 | 7 | 501 |
-| last720d | 2025-01-07 | 26 | 102 | 5 | 40 | 14 | 1626 |
+| 30d | 2026-11-29 | 1 | 9 | 2 | 1 | 0 | 0 |
+| last60d | 2026-10-30 | 2 | 13 | 2 | 2 | 0 | 0 |
+| 90d | 2026-09-30 | 2 | 15 | 2 | 2 | 0 | 0 |
+| last180d | 2026-07-02 | 2 | 18 | 2 | 3 | 0 | 0 |
+| 360d | 2026-01-03 | 8 | 43 | 2 | 18 | 7 | 0 |
+| last720d | 2025-01-08 | 26 | 105 | 2 | 40 | 14 | 1638 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for Pacsea lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:55:05Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:03:54Z._
